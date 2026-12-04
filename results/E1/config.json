@@ -1,0 +1,10 @@
+{
+  "experiment": "E1-kuhn",
+  "game": "kuhn_poker",
+  "iterations": 30000,
+  "checkpoints": 50,
+  "variants": [
+    "simultaneous",
+    "alternating"
+  ]
+}
